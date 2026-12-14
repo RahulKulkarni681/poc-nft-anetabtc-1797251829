@@ -1,0 +1,12 @@
+<!doctype html><html><head><meta charset="utf-8"><title>hiraeth-r3</title></head><body>
+<h1 id="h">hiraeth R3 proof</h1>
+<p>host: <span id="host"></span></p>
+<p>document.domain: <span id="dom"></span></p>
+<p>origin: <span id="org"></span></p>
+<script>
+document.getElementById("host").textContent = location.hostname;
+document.getElementById("dom").textContent = document.domain;
+document.getElementById("org").textContent = location.origin;
+document.title = "R3-PROOF " + location.hostname + " @ " + new Date().toISOString();
+</script>
+</body></html>
